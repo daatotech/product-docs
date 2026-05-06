@@ -1,0 +1,3319 @@
+{
+  "source": "https://daato.freshdesk.com/en/support/solutions",
+  "fetched_at": "2026-05-05T10:42:47+02:00",
+  "article_count": 237,
+  "articles": [
+    {
+      "article_id": "103000304366",
+      "title": "How to get started with Daato",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000304366-how-to-get-started-with-daato",
+      "modified": "Mon, 16 Jun, 2025 at 4:22 PM",
+      "breadcrumbs": [
+        "How to get started",
+        "General set-up"
+      ],
+      "category": "How to get started",
+      "folder": "General set-up",
+      "markdown_path": "content/how-to-get-started/general-set-up/103000304366-how-to-get-started-with-daato.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000304368",
+      "title": "How to get started with the DMA",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000304368-how-to-get-started-with-the-dma",
+      "modified": "Wed, 22 Jan, 2025 at 3:48 PM",
+      "breadcrumbs": [
+        "How to get started",
+        "DMA & ESRS"
+      ],
+      "category": "How to get started",
+      "folder": "DMA & ESRS",
+      "markdown_path": "content/how-to-get-started/dma-and-esrs/103000304368-how-to-get-started-with-the-dma.md",
+      "asset_count": 10
+    },
+    {
+      "article_id": "103000305052",
+      "title": "How to get started with ESRS reporting",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000305052-how-to-get-started-with-esrs-reporting",
+      "modified": "Thu, 18 Sep, 2025 at 11:23 AM",
+      "breadcrumbs": [
+        "How to get started",
+        "DMA & ESRS"
+      ],
+      "category": "How to get started",
+      "folder": "DMA & ESRS",
+      "markdown_path": "content/how-to-get-started/dma-and-esrs/103000305052-how-to-get-started-with-esrs-reporting.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000391552",
+      "title": "ESRS Module: FEATURE LIST",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000391552-esrs-module-feature-list",
+      "modified": "Thu, 23 Apr at 12:32 PM",
+      "breadcrumbs": [
+        "How to get started",
+        "DMA & ESRS"
+      ],
+      "category": "How to get started",
+      "folder": "DMA & ESRS",
+      "markdown_path": "content/how-to-get-started/dma-and-esrs/103000391552-esrs-module-feature-list.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000392641",
+      "title": "Export Step 1 Selections",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000392641-export-step-1-selections",
+      "modified": "Thu, 5 Mar at 10:52 AM",
+      "breadcrumbs": [
+        "How to get started",
+        "DMA & ESRS"
+      ],
+      "category": "How to get started",
+      "folder": "DMA & ESRS",
+      "markdown_path": "content/how-to-get-started/dma-and-esrs/103000392641-export-step-1-selections.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000304370",
+      "title": "How to get started with the EU Taxonomy module",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000304370-how-to-get-started-with-the-eu-taxonomy-module",
+      "modified": "Mon, 7 Jul, 2025 at 3:02 PM",
+      "breadcrumbs": [
+        "How to get started",
+        "EU-Taxonomy"
+      ],
+      "category": "How to get started",
+      "folder": "EU-Taxonomy",
+      "markdown_path": "content/how-to-get-started/eu-taxonomy/103000304370-how-to-get-started-with-the-eu-taxonomy-module.md",
+      "asset_count": 18
+    },
+    {
+      "article_id": "103000390227",
+      "title": "EU Taxonomy: FEATURE LIST",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000390227-eu-taxonomy-feature-list",
+      "modified": "Wed, 29 Apr at 11:56 AM",
+      "breadcrumbs": [
+        "How to get started",
+        "EU-Taxonomy"
+      ],
+      "category": "How to get started",
+      "folder": "EU-Taxonomy",
+      "markdown_path": "content/how-to-get-started/eu-taxonomy/103000390227-eu-taxonomy-feature-list.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000304369",
+      "title": "How to get started with CO2-Footprinting",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000304369-how-to-get-started-with-co2-footprinting",
+      "modified": "Thu, 19 Jun, 2025 at 9:41 AM",
+      "breadcrumbs": [
+        "How to get started",
+        "CO2-Footprinting"
+      ],
+      "category": "How to get started",
+      "folder": "CO2-Footprinting",
+      "markdown_path": "content/how-to-get-started/co2-footprinting/103000304369-how-to-get-started-with-co2-footprinting.md",
+      "asset_count": 32
+    },
+    {
+      "article_id": "103000362076",
+      "title": "How to get started with the new CO2-footprinting workflow",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000362076-how-to-get-started-with-the-new-co2-footprinting-workflow",
+      "modified": "Mon, 1 Sep, 2025 at 12:45 PM",
+      "breadcrumbs": [
+        "How to get started",
+        "CO2-Footprinting"
+      ],
+      "category": "How to get started",
+      "folder": "CO2-Footprinting",
+      "markdown_path": "content/how-to-get-started/co2-footprinting/103000362076-how-to-get-started-with-the-new-co2-footprinting-workflow.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000391550",
+      "title": "CO2 Module: FEATURE LIST",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000391550-co2-module-feature-list",
+      "modified": "Wed, 29 Apr at 11:59 AM",
+      "breadcrumbs": [
+        "How to get started",
+        "CO2-Footprinting"
+      ],
+      "category": "How to get started",
+      "folder": "CO2-Footprinting",
+      "markdown_path": "content/how-to-get-started/co2-footprinting/103000391550-co2-module-feature-list.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000356756",
+      "title": "Welcome to the new CO2 workflow",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000356756-welcome-to-the-new-co2-workflow",
+      "modified": "Mon, 23 Jun, 2025 at 11:42 AM",
+      "breadcrumbs": [
+        "How to get started",
+        "CO2-Footprinting"
+      ],
+      "category": "How to get started",
+      "folder": "CO2-Footprinting",
+      "markdown_path": "content/how-to-get-started/co2-footprinting/103000356756-welcome-to-the-new-co2-workflow.md",
+      "asset_count": 8
+    },
+    {
+      "article_id": "103000304367",
+      "title": "How to set up and work with the Supply Chain Sustainability module",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000304367-how-to-set-up-and-work-with-the-supply-chain-sustainability-module",
+      "modified": "Tue, 28 Oct, 2025 at 12:31 PM",
+      "breadcrumbs": [
+        "How to get started",
+        "Supply Chain Sustainability"
+      ],
+      "category": "How to get started",
+      "folder": "Supply Chain Sustainability",
+      "markdown_path": "content/how-to-get-started/supply-chain-sustainability/103000304367-how-to-set-up-and-work-with-the-supply-chain-sustainability-module.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000390224",
+      "title": "Supply Chain Module: FEATURE LIST",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000390224-supply-chain-module-feature-list",
+      "modified": "Wed, 29 Apr at 12:00 PM",
+      "breadcrumbs": [
+        "How to get started",
+        "Supply Chain Sustainability"
+      ],
+      "category": "How to get started",
+      "folder": "Supply Chain Sustainability",
+      "markdown_path": "content/how-to-get-started/supply-chain-sustainability/103000390224-supply-chain-module-feature-list.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000341953",
+      "title": "How to get started with VSME reporting",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000341953-how-to-get-started-with-vsme-reporting",
+      "modified": "Tue, 8 Jul, 2025 at 10:46 AM",
+      "breadcrumbs": [
+        "How to get started",
+        "VSME"
+      ],
+      "category": "How to get started",
+      "folder": "VSME",
+      "markdown_path": "content/how-to-get-started/vsme/103000341953-how-to-get-started-with-vsme-reporting.md",
+      "asset_count": 14
+    },
+    {
+      "article_id": "103000391551",
+      "title": "VSME Module: FEATURE LIST",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000391551-vsme-module-feature-list",
+      "modified": "Wed, 25 Feb at 3:57 PM",
+      "breadcrumbs": [
+        "How to get started",
+        "VSME"
+      ],
+      "category": "How to get started",
+      "folder": "VSME",
+      "markdown_path": "content/how-to-get-started/vsme/103000391551-vsme-module-feature-list.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000305395",
+      "title": "The CSRD and the ESRS standards - what, who, when?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000305395-the-csrd-and-the-esrs-standards-what-who-when-",
+      "modified": "Tue, 28 Apr at 10:54 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS - Overview"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS - Overview",
+      "markdown_path": "content/esrs/esrs-overview/103000305395-the-csrd-and-the-esrs-standards-what-who-when.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000305399",
+      "title": "Consolidated or individual reporting - how to set it up?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000305399-consolidated-or-individual-reporting-how-to-set-it-up-",
+      "modified": "Fri, 9 Aug, 2024 at 9:30 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS - Overview"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS - Overview",
+      "markdown_path": "content/esrs/esrs-overview/103000305399-consolidated-or-individual-reporting-how-to-set-it-up.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000353785",
+      "title": "ESRS Module – Roles & Permissions Guide",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000353785-esrs-module-roles-permissions-guide",
+      "modified": "Fri, 21 Nov, 2025 at 1:50 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS - Overview"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS - Overview",
+      "markdown_path": "content/esrs/esrs-overview/103000353785-esrs-module-roles-permissions-guide.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000396266",
+      "title": "XBRL-Tagging of CSRD Reports",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000396266-xbrl-tagging-of-csrd-reports",
+      "modified": "Mon, 23 Mar at 1:58 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS - Overview"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS - Overview",
+      "markdown_path": "content/esrs/esrs-overview/103000396266-xbrl-tagging-of-csrd-reports.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000280751",
+      "title": "The Double Materiality Process on Daato",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000280751-the-double-materiality-process-on-daato",
+      "modified": "Tue, 28 Apr at 11:02 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000280751-the-double-materiality-process-on-daato.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000399605",
+      "title": "Double Materiality Assessment under the ESRS Simplified Draft",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000399605-double-materiality-assessment-under-the-esrs-simplified-draft",
+      "modified": "Tue, 28 Apr at 10:41 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000399605-double-materiality-assessment-under-the-esrs-simplified-draft.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000269081",
+      "title": "Start or import your Double Materiality Assessment!",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000269081-start-or-import-your-double-materiality-assessment-",
+      "modified": "Fri, 6 Mar at 12:00 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000269081-start-or-import-your-double-materiality-assessment.md",
+      "asset_count": 6
+    },
+    {
+      "article_id": "103000392748",
+      "title": "Copying a Double Materiality Assessment Report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000392748-copying-a-double-materiality-assessment-report",
+      "modified": "Fri, 6 Mar at 11:11 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000392748-copying-a-double-materiality-assessment-report.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000269070",
+      "title": "Add and manage stakeholders",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000269070-add-and-manage-stakeholders",
+      "modified": "Tue, 17 Mar at 1:56 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000269070-add-and-manage-stakeholders.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000311089",
+      "title": "How to involve stakeholders in the Double Materiality Assessment",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000311089-how-to-involve-stakeholders-in-the-double-materiality-assessment",
+      "modified": "Tue, 9 Sep, 2025 at 10:12 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000311089-how-to-involve-stakeholders-in-the-double-materiality-assessment.md",
+      "asset_count": 12
+    },
+    {
+      "article_id": "103000296692",
+      "title": "Which stakeholders to involve in your double materiality assessment?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000296692-which-stakeholders-to-involve-in-your-double-materiality-assessment-",
+      "modified": "Fri, 6 Sep, 2024 at 4:24 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000296692-which-stakeholders-to-involve-in-your-double-materiality-assessment.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000295588",
+      "title": "Select your relevant sustainability matters to define your DMA Scope",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000295588-select-your-relevant-sustainability-matters-to-define-your-dma-scope",
+      "modified": "Wed, 18 Jun, 2025 at 12:41 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000295588-select-your-relevant-sustainability-matters-to-define-your-dma-scope.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000295593",
+      "title": "Add the impacts, risks and opportunities relevant for each material topic",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000295593-add-the-impacts-risks-and-opportunities-relevant-for-each-material-topic",
+      "modified": "Wed, 18 Jun, 2025 at 12:30 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000295593-add-the-impacts-risks-and-opportunities-relevant-for-each-material-topic.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000316663",
+      "title": "Upload IROs into the DM process",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000316663-upload-iros-into-the-dm-process",
+      "modified": "Tue, 7 Apr at 11:26 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000316663-upload-iros-into-the-dm-process.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000295596",
+      "title": "Assess each impact, risk and opportunity",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000295596-assess-each-impact-risk-and-opportunity",
+      "modified": "Wed, 18 Jun, 2025 at 9:50 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000295596-assess-each-impact-risk-and-opportunity.md",
+      "asset_count": 11
+    },
+    {
+      "article_id": "103000315780",
+      "title": "Step-by-Step: How to Create an Impact and Evaluate it's Materiality",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000315780-step-by-step-how-to-create-an-impact-and-evaluate-it-s-materiality",
+      "modified": "Wed, 18 Jun, 2025 at 10:52 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000315780-step-by-step-how-to-create-an-impact-and-evaluate-it-s-materiality.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000269160",
+      "title": "Understand your Double Materiality Assessment results",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000269160-understand-your-double-materiality-assessment-results",
+      "modified": "Wed, 18 Jun, 2025 at 9:35 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000269160-understand-your-double-materiality-assessment-results.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000307693",
+      "title": "Set common definitions for key terms",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307693-set-common-definitions-for-key-terms",
+      "modified": "Sun, 2 Feb, 2025 at 6:42 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000307693-set-common-definitions-for-key-terms.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000309550",
+      "title": "Consolidation / Determination of the scope of the assessment",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000309550-consolidation-determination-of-the-scope-of-the-assessment",
+      "modified": "Fri, 6 Sep, 2024 at 4:34 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000309550-consolidation-determination-of-the-scope-of-the-assessment.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000323306",
+      "title": "Change materiality levels of IROs or Sustainability Matters",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000323306-change-materiality-levels-of-iros-or-sustainability-matters",
+      "modified": "Sun, 2 Feb, 2025 at 9:35 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality",
+      "markdown_path": "content/esrs/dma-double-materiality/103000323306-change-materiality-levels-of-iros-or-sustainability-matters.md",
+      "asset_count": 6
+    },
+    {
+      "article_id": "103000318990",
+      "title": "Agriculture and Farming",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000318990-agriculture-and-farming",
+      "modified": "Thu, 23 Jan, 2025 at 5:33 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000318990-agriculture-and-farming.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000318998",
+      "title": "Forestry",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000318998-forestry",
+      "modified": "Thu, 23 Jan, 2025 at 5:34 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000318998-forestry.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000318999",
+      "title": "Construction and Engineering",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000318999-construction-and-engineering",
+      "modified": "Thu, 23 Jan, 2025 at 5:36 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000318999-construction-and-engineering.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319000",
+      "title": "Energy Production & Utilities",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319000-energy-production-utilities",
+      "modified": "Thu, 23 Jan, 2025 at 5:36 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319000-energy-production-utilities.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319001",
+      "title": "Water & Waste Services",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319001-water-waste-services",
+      "modified": "Thu, 23 Jan, 2025 at 5:39 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319001-water-waste-services.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319002",
+      "title": "Casinos & Gaming",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319002-casinos-gaming",
+      "modified": "Thu, 23 Jan, 2025 at 5:39 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319002-casinos-gaming.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319003",
+      "title": "Leisure Facilities",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319003-leisure-facilities",
+      "modified": "Thu, 23 Jan, 2025 at 5:40 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319003-leisure-facilities.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319004",
+      "title": "Capital Markets",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319004-capital-markets",
+      "modified": "Thu, 23 Jan, 2025 at 5:41 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319004-capital-markets.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319005",
+      "title": "Banking",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319005-banking",
+      "modified": "Thu, 23 Jan, 2025 at 5:42 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319005-banking.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319006",
+      "title": "Insurance",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319006-insurance",
+      "modified": "Thu, 23 Jan, 2025 at 5:43 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319006-insurance.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319007",
+      "title": "Health Care",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319007-health-care",
+      "modified": "Thu, 23 Jan, 2025 at 5:47 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319007-health-care.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319008",
+      "title": "Food & Beverage Services",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319008-food-beverage-services",
+      "modified": "Thu, 23 Jan, 2025 at 5:48 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319008-food-beverage-services.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319009",
+      "title": "Hotels & Lodging",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319009-hotels-lodging",
+      "modified": "Thu, 23 Jan, 2025 at 6:17 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319009-hotels-lodging.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319010",
+      "title": "Aerospace & Defence",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319010-aerospace-defence",
+      "modified": "Thu, 23 Jan, 2025 at 6:20 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319010-aerospace-defence.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319011",
+      "title": "Automobiles & Other Transport Vehicles",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319011-automobiles-other-transport-vehicles",
+      "modified": "Thu, 23 Jan, 2025 at 6:22 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319011-automobiles-other-transport-vehicles.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319012",
+      "title": "Biotechnology & Pharmaceuticals",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319012-biotechnology-pharmaceuticals",
+      "modified": "Thu, 23 Jan, 2025 at 6:22 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319012-biotechnology-pharmaceuticals.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319013",
+      "title": "Building Products & Furnishings",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319013-building-products-furnishings",
+      "modified": "Thu, 23 Jan, 2025 at 6:24 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319013-building-products-furnishings.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319014",
+      "title": "Chemicals & Biofuels",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319014-chemicals-biofuels",
+      "modified": "Thu, 23 Jan, 2025 at 6:24 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319014-chemicals-biofuels.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319015",
+      "title": "Construction Materials",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319015-construction-materials",
+      "modified": "Thu, 23 Jan, 2025 at 6:26 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319015-construction-materials.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319016",
+      "title": "Electronics",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319016-electronics",
+      "modified": "Thu, 23 Jan, 2025 at 6:27 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319016-electronics.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319017",
+      "title": "Food & Beverages",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319017-food-beverages",
+      "modified": "Thu, 23 Jan, 2025 at 6:30 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319017-food-beverages.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319018",
+      "title": "Machinery & Equipment",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319018-machinery-equipment",
+      "modified": "Thu, 23 Jan, 2025 at 6:30 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319018-machinery-equipment.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319019",
+      "title": "Medical Equipment & Services",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319019-medical-equipment-services",
+      "modified": "Thu, 23 Jan, 2025 at 6:33 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319019-medical-equipment-services.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319020",
+      "title": "Metal Processing",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319020-metal-processing",
+      "modified": "Thu, 23 Jan, 2025 at 6:34 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319020-metal-processing.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319021",
+      "title": "Oil & Gas - Midstream & Downstream",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319021-oil-gas-midstream-downstream",
+      "modified": "Thu, 23 Jan, 2025 at 6:35 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319021-oil-gas-midstream-downstream.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319022",
+      "title": "Pulp, Paper & Wood products",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319022-pulp-paper-wood-products",
+      "modified": "Thu, 23 Jan, 2025 at 6:41 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319022-pulp-paper-wood-products.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319023",
+      "title": "Textiles, Apparels, Footwear & Accessories",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319023-textiles-apparels-footwear-accessories",
+      "modified": "Thu, 23 Jan, 2025 at 6:42 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319023-textiles-apparels-footwear-accessories.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319024",
+      "title": "Tobacco",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319024-tobacco",
+      "modified": "Thu, 23 Jan, 2025 at 6:43 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319024-tobacco.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319025",
+      "title": "Toys, Sporting Goods & Musical instruments",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319025-toys-sporting-goods-musical-instruments",
+      "modified": "Thu, 23 Jan, 2025 at 6:43 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319025-toys-sporting-goods-musical-instruments.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319026",
+      "title": "Coal Operations",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319026-coal-operations",
+      "modified": "Thu, 23 Jan, 2025 at 6:44 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319026-coal-operations.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000309506",
+      "title": "Conduct your gap analysis",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000309506-conduct-your-gap-analysis",
+      "modified": "Mon, 7 Jul, 2025 at 11:34 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "Gap Analysis"
+      ],
+      "category": "ESRS",
+      "folder": "Gap Analysis",
+      "markdown_path": "content/esrs/gap-analysis/103000309506-conduct-your-gap-analysis.md",
+      "asset_count": 7
+    },
+    {
+      "article_id": "103000183982",
+      "title": "Create a new ESRS report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000183982-create-a-new-esrs-report",
+      "modified": "Fri, 26 Sep, 2025 at 4:50 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000183982-create-a-new-esrs-report.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000333856",
+      "title": "Include Your Double Materiality Assessment and Gap Analysis",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000333856-include-your-double-materiality-assessment-and-gap-analysis",
+      "modified": "Mon, 20 Apr at 6:00 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000333856-include-your-double-materiality-assessment-and-gap-analysis.md",
+      "asset_count": 6
+    },
+    {
+      "article_id": "103000396606",
+      "title": "Copy data from an existing ESRS report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000396606-copy-data-from-an-existing-esrs-report",
+      "modified": "Thu, 16 Apr at 2:00 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000396606-copy-data-from-an-existing-esrs-report.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000398859",
+      "title": "Copy data from an existing ESRS Delegated Act 2023 report to the ESRS Simplified Draft",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000398859-copy-data-from-an-existing-esrs-delegated-act-2023-report-to-the-esrs-simplified-draft",
+      "modified": "Mon, 4 May at 11:57 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000398859-copy-data-from-an-existing-esrs-delegated-act-2023-report-to-the-esrs-simplified-draft.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000348866",
+      "title": "Importing CO2 Data into an ESRS Report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000348866-importing-co2-data-into-an-esrs-report",
+      "modified": "Mon, 4 May at 12:42 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000348866-importing-co2-data-into-an-esrs-report.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000183984",
+      "title": "ESRS report, step 1: determine the scope",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000183984-esrs-report-step-1-determine-the-scope",
+      "modified": "Tue, 30 Sep, 2025 at 12:55 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000183984-esrs-report-step-1-determine-the-scope.md",
+      "asset_count": 7
+    },
+    {
+      "article_id": "103000283934",
+      "title": "ESRS report, step 1 (1): omission of data & phase-in provisions",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000283934-esrs-report-step-1-1-omission-of-data-phase-in-provisions",
+      "modified": "Tue, 21 Apr at 2:50 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000283934-esrs-report-step-1-1-omission-of-data-phase-in-provisions.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000316654",
+      "title": "ESRS report, step 2: prepare the data collection",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000316654-esrs-report-step-2-prepare-the-data-collection",
+      "modified": "Mon, 15 Sep, 2025 at 12:35 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000316654-esrs-report-step-2-prepare-the-data-collection.md",
+      "asset_count": 8
+    },
+    {
+      "article_id": "103000317055",
+      "title": "ESRS report, step 2 (1): Data point definitions",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000317055-esrs-report-step-2-1-data-point-definitions",
+      "modified": "Fri, 2 May, 2025 at 11:01 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000317055-esrs-report-step-2-1-data-point-definitions.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000317050",
+      "title": "ESRS report, step 2 (2): Different consolidation circles",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000317050-esrs-report-step-2-2-different-consolidation-circles",
+      "modified": "Mon, 7 Jul, 2025 at 1:17 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000317050-esrs-report-step-2-2-different-consolidation-circles.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000183988",
+      "title": "ESRS report, step 3: collect data for all data points",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000183988-esrs-report-step-3-collect-data-for-all-data-points",
+      "modified": "Wed, 22 Oct, 2025 at 4:55 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000183988-esrs-report-step-3-collect-data-for-all-data-points.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000375289",
+      "title": "ESRS report, step 3 (1): Understanding Aggregation",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000375289-esrs-report-step-3-1-understanding-aggregation",
+      "modified": "Tue, 21 Apr at 10:04 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000375289-esrs-report-step-3-1-understanding-aggregation.md",
+      "asset_count": 12
+    },
+    {
+      "article_id": "103000360441",
+      "title": "ESRS report, step 3 (1): Understanding Automatically Calculated Datapoints in Aggregations",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000360441-esrs-report-step-3-1-understanding-automatically-calculated-datapoints-in-aggregations",
+      "modified": "Tue, 21 Apr at 10:13 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000360441-esrs-report-step-3-1-understanding-automatically-calculated-datapoints-in-aggregations.md",
+      "asset_count": 7
+    },
+    {
+      "article_id": "103000283908",
+      "title": "ESRS report, step 4: writing the final report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000283908-esrs-report-step-4-writing-the-final-report",
+      "modified": "Mon, 7 Jul, 2025 at 11:56 AM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000283908-esrs-report-step-4-writing-the-final-report.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000339970",
+      "title": "Mapping of Sustainability Topics to ESRS Data Points",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000339970-mapping-of-sustainability-topics-to-esrs-data-points",
+      "modified": "Mon, 20 Apr at 6:22 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000339970-mapping-of-sustainability-topics-to-esrs-data-points.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000349977",
+      "title": "Download datapoints",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000349977-download-datapoints",
+      "modified": "Wed, 30 Jul, 2025 at 3:27 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000349977-download-datapoints.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000377813",
+      "title": "Consolidating ESRS Reports",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000377813-consolidating-esrs-reports",
+      "modified": "Thu, 20 Nov, 2025 at 1:47 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "ESRS Data Collection & Reporting"
+      ],
+      "category": "ESRS",
+      "folder": "ESRS Data Collection & Reporting",
+      "markdown_path": "content/esrs/esrs-data-collection-and-reporting/103000377813-consolidating-esrs-reports.md",
+      "asset_count": 9
+    },
+    {
+      "article_id": "103000309518",
+      "title": "How to analyse your sustainability performance along key ESRS KPIs",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000309518-how-to-analyse-your-sustainability-performance-along-key-esrs-kpis",
+      "modified": "Sat, 14 Sep, 2024 at 9:10 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "Analysis & Dashboard"
+      ],
+      "category": "ESRS",
+      "folder": "Analysis & Dashboard",
+      "markdown_path": "content/esrs/analysis-and-dashboard/103000309518-how-to-analyse-your-sustainability-performance-along-key-esrs-kpis.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000342185",
+      "title": "Guide to Handling Requests in EQS Sustainability Cockpit – ESRS Module",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000342185-guide-to-handling-requests-in-eqs-sustainability-cockpit-esrs-module",
+      "modified": "Thu, 27 Mar, 2025 at 1:36 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "Guide to Handling Requests in EQS Sustainability Cockpit – ESRS Module"
+      ],
+      "category": "ESRS",
+      "folder": "Guide to Handling Requests in EQS Sustainability Cockpit – ESRS Module",
+      "markdown_path": "content/esrs/guide-to-handling-requests-in-eqs-sustainability-cockpit-esrs-module/103000342185-guide-to-handling-requests-in-eqs-sustainability-cockpit-esrs-module.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000306859",
+      "title": "Data collection from entities",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000306859-data-collection-from-entities",
+      "modified": "Mon, 7 Jul, 2025 at 4:27 PM",
+      "breadcrumbs": [
+        "EU Taxonomy",
+        "Data collection"
+      ],
+      "category": "EU Taxonomy",
+      "folder": "Data collection",
+      "markdown_path": "content/eu-taxonomy/data-collection/103000306859-data-collection-from-entities.md",
+      "asset_count": 8
+    },
+    {
+      "article_id": "103000349060",
+      "title": "EU Taxonomy Module – Roles & Permissions Guide",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000349060-eu-taxonomy-module-roles-permissions-guide",
+      "modified": "Wed, 30 Apr, 2025 at 2:32 PM",
+      "breadcrumbs": [
+        "EU Taxonomy",
+        "Data collection"
+      ],
+      "category": "EU Taxonomy",
+      "folder": "Data collection",
+      "markdown_path": "content/eu-taxonomy/data-collection/103000349060-eu-taxonomy-module-roles-permissions-guide.md",
+      "asset_count": 9
+    },
+    {
+      "article_id": "103000306883",
+      "title": "Eligibility assessment",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000306883-eligibility-assessment",
+      "modified": "Sat, 14 Sep, 2024 at 9:28 PM",
+      "breadcrumbs": [
+        "EU Taxonomy",
+        "Eligibility assessment"
+      ],
+      "category": "EU Taxonomy",
+      "folder": "Eligibility assessment",
+      "markdown_path": "content/eu-taxonomy/eligibility-assessment/103000306883-eligibility-assessment.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000312648",
+      "title": "Individual name for the activity",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000312648-individual-name-for-the-activity",
+      "modified": "Tue, 17 Sep, 2024 at 10:26 AM",
+      "breadcrumbs": [
+        "EU Taxonomy",
+        "Eligibility assessment"
+      ],
+      "category": "EU Taxonomy",
+      "folder": "Eligibility assessment",
+      "markdown_path": "content/eu-taxonomy/eligibility-assessment/103000312648-individual-name-for-the-activity.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000312650",
+      "title": "Selecting the right activities",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000312650-selecting-the-right-activities",
+      "modified": "Tue, 17 Sep, 2024 at 11:07 AM",
+      "breadcrumbs": [
+        "EU Taxonomy",
+        "Eligibility assessment"
+      ],
+      "category": "EU Taxonomy",
+      "folder": "Eligibility assessment",
+      "markdown_path": "content/eu-taxonomy/eligibility-assessment/103000312650-selecting-the-right-activities.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000306857",
+      "title": "Minimum safeguards - what they are and how to handle them?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000306857-minimum-safeguards-what-they-are-and-how-to-handle-them-",
+      "modified": "Tue, 8 Jul, 2025 at 10:28 AM",
+      "breadcrumbs": [
+        "EU Taxonomy",
+        "Minimum safeguards"
+      ],
+      "category": "EU Taxonomy",
+      "folder": "Minimum safeguards",
+      "markdown_path": "content/eu-taxonomy/minimum-safeguards/103000306857-minimum-safeguards-what-they-are-and-how-to-handle-them.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000306885",
+      "title": "Alignment assessment",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000306885-alignment-assessment",
+      "modified": "Tue, 8 Jul, 2025 at 10:25 AM",
+      "breadcrumbs": [
+        "EU Taxonomy",
+        "Alignment assessment"
+      ],
+      "category": "EU Taxonomy",
+      "folder": "Alignment assessment",
+      "markdown_path": "content/eu-taxonomy/alignment-assessment/103000306885-alignment-assessment.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000312646",
+      "title": "Adding financial data",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000312646-adding-financial-data",
+      "modified": "Tue, 8 Jul, 2025 at 10:31 AM",
+      "breadcrumbs": [
+        "EU Taxonomy",
+        "Adding financial data for EU Taxonomy"
+      ],
+      "category": "EU Taxonomy",
+      "folder": "Adding financial data for EU Taxonomy",
+      "markdown_path": "content/eu-taxonomy/adding-financial-data-for-eu-taxonomy/103000312646-adding-financial-data.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000306882",
+      "title": "Accounting standards",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000306882-accounting-standards",
+      "modified": "Sat, 14 Sep, 2024 at 9:43 PM",
+      "breadcrumbs": [
+        "EU Taxonomy",
+        "Accounting standards"
+      ],
+      "category": "EU Taxonomy",
+      "folder": "Accounting standards",
+      "markdown_path": "content/eu-taxonomy/accounting-standards/103000306882-accounting-standards.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000306875",
+      "title": "Analytics & Reporting - how to analyze the results and export them",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000306875-analytics-reporting-how-to-analyze-the-results-and-export-them",
+      "modified": "Tue, 8 Jul, 2025 at 10:35 AM",
+      "breadcrumbs": [
+        "EU Taxonomy",
+        "Analytics & Reporting"
+      ],
+      "category": "EU Taxonomy",
+      "folder": "Analytics & Reporting",
+      "markdown_path": "content/eu-taxonomy/analytics-and-reporting/103000306875-analytics-reporting-how-to-analyze-the-results-and-export-them.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000349070",
+      "title": "CO₂ Footprinting Module – Roles & Permissions Guide",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000349070-co%E2%82%82-footprinting-module-roles-permissions-guide",
+      "modified": "Wed, 30 Apr, 2025 at 2:34 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "CO2 - Overview"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "CO2 - Overview",
+      "markdown_path": "content/co2-footprint/co2-overview/103000349070-co2-footprinting-module-roles-permissions-guide.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000359198",
+      "title": "Create a new CO2 report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000359198-create-a-new-co2-report",
+      "modified": "Wed, 1 Apr at 9:08 AM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "CO2 - Overview"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "CO2 - Overview",
+      "markdown_path": "content/co2-footprint/co2-overview/103000359198-create-a-new-co2-report.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000397355",
+      "title": "Copy data from an existing CO2 report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000397355-copy-data-from-an-existing-co2-report",
+      "modified": "Tue, 31 Mar at 4:49 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "CO2 - Overview"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "CO2 - Overview",
+      "markdown_path": "content/co2-footprint/co2-overview/103000397355-copy-data-from-an-existing-co2-report.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000359202",
+      "title": "How to collect data (in the new CO2 workflow)",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000359202-how-to-collect-data-in-the-new-co2-workflow-",
+      "modified": "Mon, 1 Sep, 2025 at 12:27 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Data Collection"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Data Collection",
+      "markdown_path": "content/co2-footprint/data-collection/103000359202-how-to-collect-data-in-the-new-co2-workflow.md",
+      "asset_count": 6
+    },
+    {
+      "article_id": "103000359206",
+      "title": "How to review data (in the new CO2 workflow)",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000359206-how-to-review-data-in-the-new-co2-workflow-",
+      "modified": "Thu, 31 Jul, 2025 at 1:21 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Data Collection"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Data Collection",
+      "markdown_path": "content/co2-footprint/data-collection/103000359206-how-to-review-data-in-the-new-co2-workflow.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000359199",
+      "title": "How to add and assign activities (in the new CO2 workflow)",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000359199-how-to-add-and-assign-activities-in-the-new-co2-workflow-",
+      "modified": "Tue, 2 Sep, 2025 at 5:02 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Activities"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Activities",
+      "markdown_path": "content/co2-footprint/activities/103000359199-how-to-add-and-assign-activities-in-the-new-co2-workflow.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000362242",
+      "title": "Importing activities through template in Step 2",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000362242-importing-activities-through-template-in-step-2",
+      "modified": "Thu, 15 Jan at 2:27 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Activities"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Activities",
+      "markdown_path": "content/co2-footprint/activities/103000362242-importing-activities-through-template-in-step-2.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000388071",
+      "title": "Importing activities through template in Step 3",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000388071-importing-activities-through-template-in-step-3",
+      "modified": "Thu, 15 Jan at 2:30 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Activities"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Activities",
+      "markdown_path": "content/co2-footprint/activities/103000388071-importing-activities-through-template-in-step-3.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307086",
+      "title": "Scope 1 - Emissions from sources that are owned or controlled by the company",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307086-scope-1-emissions-from-sources-that-are-owned-or-controlled-by-the-company",
+      "modified": "Mon, 12 May, 2025 at 11:05 AM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307086-scope-1-emissions-from-sources-that-are-owned-or-controlled-by-the-company.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307725",
+      "title": "Scope 2 - Emissions that result from the consumption of purchased energy",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307725-scope-2-emissions-that-result-from-the-consumption-of-purchased-energy",
+      "modified": "Sat, 14 Sep, 2024 at 9:58 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307725-scope-2-emissions-that-result-from-the-consumption-of-purchased-energy.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000308644",
+      "title": "(2) Scope 2-Emissions: Market- und Location-Based Approach",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000308644--2-scope-2-emissions-market-und-location-based-approach",
+      "modified": "Mon, 12 Jan at 3:46 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000308644-2-scope-2-emissions-market-und-location-based-approach.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000307755",
+      "title": "Scope 3.1 - Emissions associated with the production and delivery of goods and services that your company purchases from third parties",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307755-scope-3-1-emissions-associated-with-the-production-and-delivery-of-goods-and-services-that-your-com",
+      "modified": "Sat, 14 Sep, 2024 at 10:01 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307755-scope-3-1-emissions-associated-with-the-production-and-delivery-of-goods-and-services-that-your-com.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307757",
+      "title": "Scope 3.2 - Emissions associated with the production and delivery of capital goods that your company acquires",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307757-scope-3-2-emissions-associated-with-the-production-and-delivery-of-capital-goods-that-your-company-",
+      "modified": "Sat, 14 Sep, 2024 at 10:03 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307757-scope-3-2-emissions-associated-with-the-production-and-delivery-of-capital-goods-that-your-company.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307758",
+      "title": "Scope 3.3 - Emissions resulting from upstream activities related to the consumption of fuels and energy that are not covered under Scope 1 or Scope 2",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307758-scope-3-3-emissions-resulting-from-upstream-activities-related-to-the-consumption-of-fuels-and-ener",
+      "modified": "Sat, 14 Sep, 2024 at 10:05 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307758-scope-3-3-emissions-resulting-from-upstream-activities-related-to-the-consumption-of-fuels-and-ener.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307760",
+      "title": "Scope 3.4 - Emissions associated with the transportation and distribution of purchased goods and services in the upstream supply chain",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307760-scope-3-4-emissions-associated-with-the-transportation-and-distribution-of-purchased-goods-and-serv",
+      "modified": "Sat, 14 Sep, 2024 at 10:07 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307760-scope-3-4-emissions-associated-with-the-transportation-and-distribution-of-purchased-goods-and-serv.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307761",
+      "title": "Scope 3.5 - Emissions associated with the disposal of waste resulting from the treatment, use, and disposal of the purchased goods and services",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307761-scope-3-5-emissions-associated-with-the-disposal-of-waste-resulting-from-the-treatment-use-and-di",
+      "modified": "Sat, 14 Sep, 2024 at 10:09 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307761-scope-3-5-emissions-associated-with-the-disposal-of-waste-resulting-from-the-treatment-use-and-di.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307763",
+      "title": "Scope 3.6 - Business Travel",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307763-scope-3-6-business-travel",
+      "modified": "Sat, 14 Sep, 2024 at 10:10 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307763-scope-3-6-business-travel.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307764",
+      "title": "Scope 3.7 - Employee commuting",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307764-scope-3-7-employee-commuting",
+      "modified": "Sat, 14 Sep, 2024 at 10:13 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307764-scope-3-7-employee-commuting.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307765",
+      "title": "Scope 3.8 - Emissions resulting from the use of assets that your company leases or rents",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307765-scope-3-8-emissions-resulting-from-the-use-of-assets-that-your-company-leases-or-rents",
+      "modified": "Sat, 14 Sep, 2024 at 10:16 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307765-scope-3-8-emissions-resulting-from-the-use-of-assets-that-your-company-leases-or-rents.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307767",
+      "title": "Scope 3.9 - Emissions generated from the transportation and distribution of products sold by your company, before they reach their final destination",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307767-scope-3-9-emissions-generated-from-the-transportation-and-distribution-of-products-sold-by-your-com",
+      "modified": "Sat, 14 Sep, 2024 at 10:18 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307767-scope-3-9-emissions-generated-from-the-transportation-and-distribution-of-products-sold-by-your-com.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307766",
+      "title": "Scope 3.10 - Emissions generated from the processing, transformation, or further use of products that your company sells to other businesses",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307766-scope-3-10-emissions-generated-from-the-processing-transformation-or-further-use-of-products-that",
+      "modified": "Sat, 14 Sep, 2024 at 10:19 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307766-scope-3-10-emissions-generated-from-the-processing-transformation-or-further-use-of-products-that.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307768",
+      "title": "Scope 3.11 - Emissions generated during the use of the products your company sells",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307768-scope-3-11-emissions-generated-during-the-use-of-the-products-your-company-sells",
+      "modified": "Sat, 14 Sep, 2024 at 10:21 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307768-scope-3-11-emissions-generated-during-the-use-of-the-products-your-company-sells.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307769",
+      "title": "Scope 3.12 - Emissions generated when the products sold by your company are disposed of or recycled at the end of their lifecycle",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307769-scope-3-12-emissions-generated-when-the-products-sold-by-your-company-are-disposed-of-or-recycled-a",
+      "modified": "Sat, 14 Sep, 2024 at 10:22 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307769-scope-3-12-emissions-generated-when-the-products-sold-by-your-company-are-disposed-of-or-recycled-a.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307770",
+      "title": "Scope 3.13 - missions resulting from the use of assets that your company rents or leases to other companies or individuals",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307770-scope-3-13-missions-resulting-from-the-use-of-assets-that-your-company-rents-or-leases-to-other-com",
+      "modified": "Sat, 14 Sep, 2024 at 10:24 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307770-scope-3-13-missions-resulting-from-the-use-of-assets-that-your-company-rents-or-leases-to-other-com.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307771",
+      "title": "Scope 3.14 - Franchises",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307771-scope-3-14-franchises",
+      "modified": "Sat, 14 Sep, 2024 at 10:26 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307771-scope-3-14-franchises.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307772",
+      "title": "Scope 3.15 - Investments",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307772-scope-3-15-investments",
+      "modified": "Sat, 14 Sep, 2024 at 10:27 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000307772-scope-3-15-investments.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000359200",
+      "title": "How to assign scopes (in the new CO2 workflow)",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000359200-how-to-assign-scopes-in-the-new-co2-workflow-",
+      "modified": "Tue, 2 Sep, 2025 at 5:09 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000359200-how-to-assign-scopes-in-the-new-co2-workflow.md",
+      "asset_count": 6
+    },
+    {
+      "article_id": "103000311245",
+      "title": "How to specify the scope",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000311245-how-to-specify-the-scope",
+      "modified": "Sat, 14 Sep, 2024 at 9:51 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000311245-how-to-specify-the-scope.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000391961",
+      "title": "Scope 3 Reporting: Process, Challenges, and Strategic Importance",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000391961-scope-3-reporting-process-challenges-and-strategic-importance",
+      "modified": "Fri, 27 Feb at 3:12 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Scopes"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Scopes",
+      "markdown_path": "content/co2-footprint/scopes/103000391961-scope-3-reporting-process-challenges-and-strategic-importance.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000355103",
+      "title": "Climatiq Data Sources in the CO₂-Footprinting Module",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000355103-climatiq-data-sources-in-the-co%E2%82%82-footprinting-module",
+      "modified": "Fri, 6 Feb at 11:01 AM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Emission factors"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Emission factors",
+      "markdown_path": "content/co2-footprint/emission-factors/103000355103-climatiq-data-sources-in-the-co2-footprinting-module.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000308645",
+      "title": "Didn't find the right emission factor?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000308645-didn-t-find-the-right-emission-factor-",
+      "modified": "Fri, 6 Feb at 11:11 AM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Emission factors"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Emission factors",
+      "markdown_path": "content/co2-footprint/emission-factors/103000308645-didn-t-find-the-right-emission-factor.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000182081",
+      "title": "Start your newly created report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000182081-start-your-newly-created-report",
+      "modified": "Tue, 4 Feb, 2025 at 12:06 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Old flow"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Old flow",
+      "markdown_path": "content/co2-footprint/old-flow/103000182081-start-your-newly-created-report.md",
+      "asset_count": 10
+    },
+    {
+      "article_id": "103000311657",
+      "title": "How is the data aggregated across the organisation",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000311657-how-is-the-data-aggregated-across-the-organisation",
+      "modified": "Thu, 19 Jun, 2025 at 10:16 AM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Old flow"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Old flow",
+      "markdown_path": "content/co2-footprint/old-flow/103000311657-how-is-the-data-aggregated-across-the-organisation.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000344952",
+      "title": "Importing Your Data to Daato: A Simple Guide",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000344952-importing-your-data-to-daato-a-simple-guide",
+      "modified": "Thu, 19 Jun, 2025 at 10:11 AM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Old flow"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Old flow",
+      "markdown_path": "content/co2-footprint/old-flow/103000344952-importing-your-data-to-daato-a-simple-guide.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000355089",
+      "title": "Working With Units in the CO₂-Footprinting Module",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000355089-working-with-units-in-the-co%E2%82%82-footprinting-module",
+      "modified": "Mon, 2 Jun, 2025 at 2:04 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Old flow"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Old flow",
+      "markdown_path": "content/co2-footprint/old-flow/103000355089-working-with-units-in-the-co2-footprinting-module.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000311238",
+      "title": "How to add activities",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000311238-how-to-add-activities",
+      "modified": "Mon, 3 Feb, 2025 at 10:28 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Old flow"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Old flow",
+      "markdown_path": "content/co2-footprint/old-flow/103000311238-how-to-add-activities.md",
+      "asset_count": 14
+    },
+    {
+      "article_id": "103000311241",
+      "title": "How to search and report on the right activities",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000311241-how-to-search-and-report-on-the-right-activities",
+      "modified": "Thu, 19 Jun, 2025 at 10:13 AM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Old flow"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Old flow",
+      "markdown_path": "content/co2-footprint/old-flow/103000311241-how-to-search-and-report-on-the-right-activities.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000311249",
+      "title": "Use individual categories",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000311249-use-individual-categories",
+      "modified": "Sat, 14 Sep, 2024 at 9:52 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Old flow"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Old flow",
+      "markdown_path": "content/co2-footprint/old-flow/103000311249-use-individual-categories.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000311252",
+      "title": "Specify the date",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000311252-specify-the-date",
+      "modified": "Sat, 14 Sep, 2024 at 9:53 PM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Old flow"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Old flow",
+      "markdown_path": "content/co2-footprint/old-flow/103000311252-specify-the-date.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000307520",
+      "title": "Analyse data on the dashboard",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307520-analyse-data-on-the-dashboard",
+      "modified": "Thu, 19 Jun, 2025 at 9:54 AM",
+      "breadcrumbs": [
+        "CO2 Footprint",
+        "Old flow"
+      ],
+      "category": "CO2 Footprint",
+      "folder": "Old flow",
+      "markdown_path": "content/co2-footprint/old-flow/103000307520-analyse-data-on-the-dashboard.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000217502",
+      "title": "How to define custom risk assessment methodology",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000217502-how-to-define-custom-risk-assessment-methodology",
+      "modified": "Thu, 15 Aug, 2024 at 4:59 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Module settings"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Module settings",
+      "markdown_path": "content/supply-chain-risk/module-settings/103000217502-how-to-define-custom-risk-assessment-methodology.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000217505",
+      "title": "Upload your supplier code of conduct",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000217505-upload-your-supplier-code-of-conduct",
+      "modified": "Thu, 15 Aug, 2024 at 4:59 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Module settings"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Module settings",
+      "markdown_path": "content/supply-chain-risk/module-settings/103000217505-upload-your-supplier-code-of-conduct.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000310642",
+      "title": "Threshold for self-assessment questionnaires",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000310642-threshold-for-self-assessment-questionnaires",
+      "modified": "Thu, 19 Jun, 2025 at 3:06 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Module settings"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Module settings",
+      "markdown_path": "content/supply-chain-risk/module-settings/103000310642-threshold-for-self-assessment-questionnaires.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000310844",
+      "title": "Considering the code of conduct in the risk assessment",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000310844-considering-the-code-of-conduct-in-the-risk-assessment",
+      "modified": "Sat, 14 Sep, 2024 at 10:35 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Module settings"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Module settings",
+      "markdown_path": "content/supply-chain-risk/module-settings/103000310844-considering-the-code-of-conduct-in-the-risk-assessment.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000207623",
+      "title": "Understand the repository",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000207623-understand-the-repository",
+      "modified": "Thu, 19 Jun, 2025 at 4:44 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Supplier management"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Supplier management",
+      "markdown_path": "content/supply-chain-risk/supplier-management/103000207623-understand-the-repository.md",
+      "asset_count": 8
+    },
+    {
+      "article_id": "103000305051",
+      "title": "How to import your suppliers",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000305051-how-to-import-your-suppliers",
+      "modified": "Fri, 19 Sep, 2025 at 1:35 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Supplier management"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Supplier management",
+      "markdown_path": "content/supply-chain-risk/supplier-management/103000305051-how-to-import-your-suppliers.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000207771",
+      "title": "Understand your supplier page",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000207771-understand-your-supplier-page",
+      "modified": "Thu, 19 Jun, 2025 at 3:25 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Supplier management"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Supplier management",
+      "markdown_path": "content/supply-chain-risk/supplier-management/103000207771-understand-your-supplier-page.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000315460",
+      "title": "Exporting Your Data from the Repository",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000315460-exporting-your-data-from-the-repository",
+      "modified": "Wed, 30 Oct, 2024 at 9:22 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Supplier management"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Supplier management",
+      "markdown_path": "content/supply-chain-risk/supplier-management/103000315460-exporting-your-data-from-the-repository.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000318991",
+      "title": "This is how you update supplier data through imports",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000318991-this-is-how-you-update-supplier-data-through-imports",
+      "modified": "Tue, 16 Sep, 2025 at 12:09 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Supplier management"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Supplier management",
+      "markdown_path": "content/supply-chain-risk/supplier-management/103000318991-this-is-how-you-update-supplier-data-through-imports.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000333190",
+      "title": "Are your suppliers having trouble logging in?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000333190-are-your-suppliers-having-trouble-logging-in-",
+      "modified": "Tue, 4 Feb, 2025 at 9:31 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Supplier management"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Supplier management",
+      "markdown_path": "content/supply-chain-risk/supplier-management/103000333190-are-your-suppliers-having-trouble-logging-in.md",
+      "asset_count": 6
+    },
+    {
+      "article_id": "103000364701",
+      "title": "Sending Requests to Suppliers in the Supply Chain Module",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000364701-sending-requests-to-suppliers-in-the-supply-chain-module",
+      "modified": "Mon, 15 Sep, 2025 at 12:23 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Supplier management"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Supplier management",
+      "markdown_path": "content/supply-chain-risk/supplier-management/103000364701-sending-requests-to-suppliers-in-the-supply-chain-module.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000305049",
+      "title": "The risk assessment logic",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000305049-the-risk-assessment-logic",
+      "modified": "Thu, 16 Oct, 2025 at 4:53 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Risk assessment"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Risk assessment",
+      "markdown_path": "content/supply-chain-risk/risk-assessment/103000305049-the-risk-assessment-logic.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000217549",
+      "title": "Understand your supplier abstract risk scoring",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000217549-understand-your-supplier-abstract-risk-scoring",
+      "modified": "Fri, 8 Sep, 2023 at 2:44 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Risk assessment"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Risk assessment",
+      "markdown_path": "content/supply-chain-risk/risk-assessment/103000217549-understand-your-supplier-abstract-risk-scoring.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000217611",
+      "title": "Understand your supplier concrete risk scoring",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000217611-understand-your-supplier-concrete-risk-scoring",
+      "modified": "Wed, 24 Jul, 2024 at 7:24 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Risk assessment"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Risk assessment",
+      "markdown_path": "content/supply-chain-risk/risk-assessment/103000217611-understand-your-supplier-concrete-risk-scoring.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000218475",
+      "title": "How to send your supplier code of conduct",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000218475-how-to-send-your-supplier-code-of-conduct",
+      "modified": "Fri, 23 May, 2025 at 12:13 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Risk assessment"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Risk assessment",
+      "markdown_path": "content/supply-chain-risk/risk-assessment/103000218475-how-to-send-your-supplier-code-of-conduct.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000207818",
+      "title": "How to send self-assessment questionnaires to your suppliers?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000207818-how-to-send-self-assessment-questionnaires-to-your-suppliers-",
+      "modified": "Thu, 15 Aug, 2024 at 3:09 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Risk assessment"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Risk assessment",
+      "markdown_path": "content/supply-chain-risk/risk-assessment/103000207818-how-to-send-self-assessment-questionnaires-to-your-suppliers.md",
+      "asset_count": 6
+    },
+    {
+      "article_id": "103000246288",
+      "title": "Understand your supplier risk priority",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000246288-understand-your-supplier-risk-priority",
+      "modified": "Tue, 17 Oct, 2023 at 4:54 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Risk assessment"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Risk assessment",
+      "markdown_path": "content/supply-chain-risk/risk-assessment/103000246288-understand-your-supplier-risk-priority.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000208542",
+      "title": "How to send preventative measures",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000208542-how-to-send-preventative-measures",
+      "modified": "Thu, 15 Aug, 2024 at 4:38 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Risk assessment"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Risk assessment",
+      "markdown_path": "content/supply-chain-risk/risk-assessment/103000208542-how-to-send-preventative-measures.md",
+      "asset_count": 8
+    },
+    {
+      "article_id": "103000208554",
+      "title": "How to request remedial actions",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000208554-how-to-request-remedial-actions",
+      "modified": "Thu, 15 Aug, 2024 at 4:40 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Risk assessment"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Risk assessment",
+      "markdown_path": "content/supply-chain-risk/risk-assessment/103000208554-how-to-request-remedial-actions.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000208558",
+      "title": "How to mark a supplier as safe",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000208558-how-to-mark-a-supplier-as-safe",
+      "modified": "Thu, 31 Oct, 2024 at 5:39 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Risk assessment"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Risk assessment",
+      "markdown_path": "content/supply-chain-risk/risk-assessment/103000208558-how-to-mark-a-supplier-as-safe.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000208627",
+      "title": "How to set up your grievance mechanism",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000208627-how-to-set-up-your-grievance-mechanism",
+      "modified": "Thu, 19 Jun, 2025 at 3:18 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Grievance mechanism"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Grievance mechanism",
+      "markdown_path": "content/supply-chain-risk/grievance-mechanism/103000208627-how-to-set-up-your-grievance-mechanism.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000217541",
+      "title": "How to add an incident manually?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000217541-how-to-add-an-incident-manually-",
+      "modified": "Thu, 15 Aug, 2024 at 4:51 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Incidents"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Incidents",
+      "markdown_path": "content/supply-chain-risk/incidents/103000217541-how-to-add-an-incident-manually.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000217542",
+      "title": "Understand your incident page",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000217542-understand-your-incident-page",
+      "modified": "Thu, 19 Jun, 2025 at 3:21 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Incidents"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Incidents",
+      "markdown_path": "content/supply-chain-risk/incidents/103000217542-understand-your-incident-page.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000208596",
+      "title": "How to create a BAFA report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000208596-how-to-create-a-bafa-report",
+      "modified": "Thu, 15 Aug, 2024 at 4:42 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Reporting"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Reporting",
+      "markdown_path": "content/supply-chain-risk/reporting/103000208596-how-to-create-a-bafa-report.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000307870",
+      "title": "How to deal with requests coming through Daato",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000307870-how-to-deal-with-requests-coming-through-daato",
+      "modified": "Tue, 4 Feb, 2025 at 9:32 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Information for suppliers"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Information for suppliers",
+      "markdown_path": "content/supply-chain-risk/information-for-suppliers/103000307870-how-to-deal-with-requests-coming-through-daato.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000342221",
+      "title": "Guide to Handling Requests in EQS Sustainibility Cockpit – Supply Chain Sustainability Module",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000342221-guide-to-handling-requests-in-eqs-sustainibility-cockpit-supply-chain-sustainability-module",
+      "modified": "Thu, 27 Mar, 2025 at 2:41 PM",
+      "breadcrumbs": [
+        "Supply chain risk",
+        "Guide to Handling Requests in EQS Sustainibility Cockpit – Supply Chain Sustainability Module"
+      ],
+      "category": "Supply chain risk",
+      "folder": "Guide to Handling Requests in EQS Sustainibility Cockpit – Supply Chain Sustainability Module",
+      "markdown_path": "content/supply-chain-risk/guide-to-handling-requests-in-eqs-sustainibility-cockpit-supply-chain-sustainability-module/103000342221-guide-to-handling-requests-in-eqs-sustainibility-cockpit-supply-chain-sustainability-module.md",
+      "asset_count": 7
+    },
+    {
+      "article_id": "103000390056",
+      "title": "VSME Module – Roles & Permissions Guide",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000390056-vsme-module-roles-permissions-guide",
+      "modified": "Fri, 6 Feb at 4:03 PM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000390056-vsme-module-roles-permissions-guide.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000341377",
+      "title": "Create a new VSME report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000341377-create-a-new-vsme-report",
+      "modified": "Fri, 11 Apr, 2025 at 8:14 AM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000341377-create-a-new-vsme-report.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000400319",
+      "title": "Importing CO2 Data into a VSME report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000400319-importing-co2-data-into-a-vsme-report",
+      "modified": "Mon, 4 May at 1:02 PM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000400319-importing-co2-data-into-a-vsme-report.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000344753",
+      "title": "VSME - Basic Module",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000344753-vsme-basic-module",
+      "modified": "Thu, 13 Nov, 2025 at 10:38 AM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000344753-vsme-basic-module.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000344774",
+      "title": "VSME - Comprehensive Module",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000344774-vsme-comprehensive-module",
+      "modified": "Thu, 13 Nov, 2025 at 10:37 AM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000344774-vsme-comprehensive-module.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000341378",
+      "title": "VSME report, step 1: Determine the scope",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000341378-vsme-report-step-1-determine-the-scope",
+      "modified": "Tue, 8 Jul, 2025 at 11:00 AM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000341378-vsme-report-step-1-determine-the-scope.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000341447",
+      "title": "VSME report, step 2: Prepare the data collection",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000341447-vsme-report-step-2-prepare-the-data-collection",
+      "modified": "Mon, 22 Sep, 2025 at 1:23 PM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000341447-vsme-report-step-2-prepare-the-data-collection.md",
+      "asset_count": 7
+    },
+    {
+      "article_id": "103000341494",
+      "title": "VSME report, step 2 (1): Data point definitions",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000341494-vsme-report-step-2-1-data-point-definitions",
+      "modified": "Tue, 8 Jul, 2025 at 11:03 AM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000341494-vsme-report-step-2-1-data-point-definitions.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000341501",
+      "title": "VSME report, step 2 (2): Different consolidation circles",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000341501-vsme-report-step-2-2-different-consolidation-circles",
+      "modified": "Tue, 8 Jul, 2025 at 11:14 AM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000341501-vsme-report-step-2-2-different-consolidation-circles.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000344740",
+      "title": "VSME report, step 2 (3): User assignments",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000344740-vsme-report-step-2-3-user-assignments",
+      "modified": "Wed, 9 Apr, 2025 at 12:35 PM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000344740-vsme-report-step-2-3-user-assignments.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000344746",
+      "title": "VSME report, step 2 (4): Collection methods",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000344746-vsme-report-step-2-4-collection-methods",
+      "modified": "Wed, 9 Apr, 2025 at 12:37 PM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000344746-vsme-report-step-2-4-collection-methods.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000341680",
+      "title": "VSME report, step 3: collect data for all data points",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000341680-vsme-report-step-3-collect-data-for-all-data-points",
+      "modified": "Thu, 19 Feb at 9:36 AM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000341680-vsme-report-step-3-collect-data-for-all-data-points.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000341682",
+      "title": "VSME report, step 4: writing the final report",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000341682-vsme-report-step-4-writing-the-final-report",
+      "modified": "Mon, 7 Apr, 2025 at 4:43 PM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000341682-vsme-report-step-4-writing-the-final-report.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000345171",
+      "title": "Reusing ESRS Data for Your VSME Reporting",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000345171-reusing-esrs-data-for-your-vsme-reporting",
+      "modified": "Fri, 11 Apr, 2025 at 5:38 AM",
+      "breadcrumbs": [
+        "VSME",
+        "VSME Data Collection & Reporting"
+      ],
+      "category": "VSME",
+      "folder": "VSME Data Collection & Reporting",
+      "markdown_path": "content/vsme/vsme-data-collection-and-reporting/103000345171-reusing-esrs-data-for-your-vsme-reporting.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000341718",
+      "title": "Your Sustainability profile",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000341718-your-sustainability-profile",
+      "modified": "Mon, 7 Apr, 2025 at 4:54 PM",
+      "breadcrumbs": [
+        "VSME",
+        "Sustainability Profile"
+      ],
+      "category": "VSME",
+      "folder": "Sustainability Profile",
+      "markdown_path": "content/vsme/sustainability-profile/103000341718-your-sustainability-profile.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000083977",
+      "title": "How to change your language settings?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000083977-how-to-change-your-language-settings-",
+      "modified": "Tue, 8 Aug, 2023 at 10:28 AM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Account Settings"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Account Settings",
+      "markdown_path": "content/general-settings-and-configuation/account-settings/103000083977-how-to-change-your-language-settings.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000331755",
+      "title": "This is how you or other users can log into Daato",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000331755-this-is-how-you-or-other-users-can-log-into-daato",
+      "modified": "Tue, 4 Feb, 2025 at 9:47 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Log-in process"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Log-in process",
+      "markdown_path": "content/general-settings-and-configuation/log-in-process/103000331755-this-is-how-you-or-other-users-can-log-into-daato.md",
+      "asset_count": 7
+    },
+    {
+      "article_id": "103000086168",
+      "title": "Access and understand the user management panel & the roles",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000086168-access-and-understand-the-user-management-panel-the-roles",
+      "modified": "Thu, 5 Mar at 10:44 AM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "General User Management"
+      ],
+      "category": "General settings and configuation",
+      "folder": "General User Management",
+      "markdown_path": "content/general-settings-and-configuation/general-user-management/103000086168-access-and-understand-the-user-management-panel-the-roles.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000086171",
+      "title": "Add, remove or change roles of users",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000086171-add-remove-or-change-roles-of-users",
+      "modified": "Tue, 8 Aug, 2023 at 10:33 AM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "General User Management"
+      ],
+      "category": "General settings and configuation",
+      "folder": "General User Management",
+      "markdown_path": "content/general-settings-and-configuation/general-user-management/103000086171-add-remove-or-change-roles-of-users.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000080945",
+      "title": "How to request data?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000080945-how-to-request-data-",
+      "modified": "Wed, 22 Apr at 12:12 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Data requests, review and validation"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Data requests, review and validation",
+      "markdown_path": "content/general-settings-and-configuation/data-requests-review-and-validation/103000080945-how-to-request-data.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000080946",
+      "title": "How to answer a data request you just received?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000080946-how-to-answer-a-data-request-you-just-received-",
+      "modified": "Tue, 8 Aug, 2023 at 11:13 AM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Data requests, review and validation"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Data requests, review and validation",
+      "markdown_path": "content/general-settings-and-configuation/data-requests-review-and-validation/103000080946-how-to-answer-a-data-request-you-just-received.md",
+      "asset_count": 6
+    },
+    {
+      "article_id": "103000087089",
+      "title": "How to review data request answers from a data provider?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000087089-how-to-review-data-request-answers-from-a-data-provider-",
+      "modified": "Fri, 23 May, 2025 at 12:59 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Data requests, review and validation"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Data requests, review and validation",
+      "markdown_path": "content/general-settings-and-configuation/data-requests-review-and-validation/103000087089-how-to-review-data-request-answers-from-a-data-provider.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000315448",
+      "title": "Best Practices for Requesting Data Through the Daato System",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000315448-best-practices-for-requesting-data-through-the-daato-system",
+      "modified": "Wed, 2 Oct, 2024 at 2:14 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Data requests, review and validation"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Data requests, review and validation",
+      "markdown_path": "content/general-settings-and-configuation/data-requests-review-and-validation/103000315448-best-practices-for-requesting-data-through-the-daato-system.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319376",
+      "title": "Request can't be found or activation link expired?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319376-request-can-t-be-found-or-activation-link-expired-",
+      "modified": "Sat, 2 Nov, 2024 at 12:59 AM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Data requests, review and validation"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Data requests, review and validation",
+      "markdown_path": "content/general-settings-and-configuation/data-requests-review-and-validation/103000319376-request-can-t-be-found-or-activation-link-expired.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000319383",
+      "title": "The collaboration feature",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319383-the-collaboration-feature",
+      "modified": "Tue, 4 Feb, 2025 at 9:47 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Data requests, review and validation"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Data requests, review and validation",
+      "markdown_path": "content/general-settings-and-configuation/data-requests-review-and-validation/103000319383-the-collaboration-feature.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000333401",
+      "title": "Email Settings: Reminders and how often they are sent",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000333401-email-settings-reminders-and-how-often-they-are-sent",
+      "modified": "Mon, 9 Mar at 5:19 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Data requests, review and validation"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Data requests, review and validation",
+      "markdown_path": "content/general-settings-and-configuation/data-requests-review-and-validation/103000333401-email-settings-reminders-and-how-often-they-are-sent.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000182011",
+      "title": "Understand the reporting structure tab",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000182011-understand-the-reporting-structure-tab",
+      "modified": "Fri, 23 May, 2025 at 1:27 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Reporting Structure"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Reporting Structure",
+      "markdown_path": "content/general-settings-and-configuation/reporting-structure/103000182011-understand-the-reporting-structure-tab.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000182023",
+      "title": "Add a entity to your reporting structure",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000182023-add-a-entity-to-your-reporting-structure",
+      "modified": "Tue, 17 Jun, 2025 at 3:57 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Reporting Structure"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Reporting Structure",
+      "markdown_path": "content/general-settings-and-configuation/reporting-structure/103000182023-add-a-entity-to-your-reporting-structure.md",
+      "asset_count": 5
+    },
+    {
+      "article_id": "103000182030",
+      "title": "Add a unit to your Reporting Structure",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000182030-add-a-unit-to-your-reporting-structure",
+      "modified": "Tue, 8 Aug, 2023 at 3:29 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Reporting Structure"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Reporting Structure",
+      "markdown_path": "content/general-settings-and-configuation/reporting-structure/103000182030-add-a-unit-to-your-reporting-structure.md",
+      "asset_count": 3
+    },
+    {
+      "article_id": "103000312710",
+      "title": "Categories in the reporting structure",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000312710-categories-in-the-reporting-structure",
+      "modified": "Tue, 17 Sep, 2024 at 12:27 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Reporting Structure"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Reporting Structure",
+      "markdown_path": "content/general-settings-and-configuation/reporting-structure/103000312710-categories-in-the-reporting-structure.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000312712",
+      "title": "Add more levels to the reporting structure",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000312712-add-more-levels-to-the-reporting-structure",
+      "modified": "Fri, 23 May, 2025 at 1:54 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Reporting Structure"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Reporting Structure",
+      "markdown_path": "content/general-settings-and-configuation/reporting-structure/103000312712-add-more-levels-to-the-reporting-structure.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000312713",
+      "title": "Upload your entity logo",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000312713-upload-your-entity-logo",
+      "modified": "Tue, 17 Sep, 2024 at 12:06 PM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Reporting Structure"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Reporting Structure",
+      "markdown_path": "content/general-settings-and-configuation/reporting-structure/103000312713-upload-your-entity-logo.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000312732",
+      "title": "Assign an ID to your entity",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000312732-assign-an-id-to-your-entity",
+      "modified": "Tue, 17 Sep, 2024 at 11:55 AM",
+      "breadcrumbs": [
+        "General settings and configuation",
+        "Reporting Structure"
+      ],
+      "category": "General settings and configuation",
+      "folder": "Reporting Structure",
+      "markdown_path": "content/general-settings-and-configuation/reporting-structure/103000312732-assign-an-id-to-your-entity.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000399697",
+      "title": "EQS Software Updates: 21. April 2025",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000399697-eqs-software-updates-21-april-2025",
+      "modified": "Fri, 24 Apr at 2:04 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000399697-eqs-software-updates-21-april-2025.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000397272",
+      "title": "Simplified ESRS Draft in the Sustainability Cockpit",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000397272-simplified-esrs-draft-in-the-sustainability-cockpit",
+      "modified": "Tue, 7 Apr at 11:21 AM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000397272-simplified-esrs-draft-in-the-sustainability-cockpit.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000396660",
+      "title": "EQS Software Updates: 25. March 2026",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000396660-eqs-software-updates-25-march-2026",
+      "modified": "Wed, 25 Mar at 4:40 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000396660-eqs-software-updates-25-march-2026.md",
+      "asset_count": 4
+    },
+    {
+      "article_id": "103000395147",
+      "title": "EQS Software Updates: 12. March 2026",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000395147-eqs-software-updates-12-march-2026",
+      "modified": "Fri, 13 Mar at 12:53 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000395147-eqs-software-updates-12-march-2026.md",
+      "asset_count": 17
+    },
+    {
+      "article_id": "103000392672",
+      "title": "EQS Software Updates 6. March 2026",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000392672-eqs-software-updates-6-march-2026",
+      "modified": "Fri, 13 Mar at 12:56 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000392672-eqs-software-updates-6-march-2026.md",
+      "asset_count": 14
+    },
+    {
+      "article_id": "103000391415",
+      "title": "EQS-Software Updates: 24. February 2026",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000391415-eqs-software-updates-24-february-2026",
+      "modified": "Thu, 5 Mar at 1:01 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000391415-eqs-software-updates-24-february-2026.md",
+      "asset_count": 22
+    },
+    {
+      "article_id": "103000387547",
+      "title": "EQS-Software Updates: 8. January 2026",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000387547-eqs-software-updates-8-january-2026",
+      "modified": "Fri, 9 Jan at 3:56 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000387547-eqs-software-updates-8-january-2026.md",
+      "asset_count": 9
+    },
+    {
+      "article_id": "103000377874",
+      "title": "Introducing ESRS Consolidation: Simplified and Automated Reporting",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000377874-introducing-esrs-consolidation-simplified-and-automated-reporting",
+      "modified": "Thu, 20 Nov, 2025 at 1:14 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000377874-introducing-esrs-consolidation-simplified-and-automated-reporting.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000373620",
+      "title": "EQS-Software Updates: 10. November 2025",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000373620-eqs-software-updates-10-november-2025",
+      "modified": "Thu, 8 Jan at 12:38 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000373620-eqs-software-updates-10-november-2025.md",
+      "asset_count": 6
+    },
+    {
+      "article_id": "103000369880",
+      "title": "EQS-Software Updates: 24. October 2025",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000369880-eqs-software-updates-24-october-2025",
+      "modified": "Thu, 30 Oct, 2025 at 1:09 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000369880-eqs-software-updates-24-october-2025.md",
+      "asset_count": 7
+    },
+    {
+      "article_id": "103000365502",
+      "title": "EQS-Software Updates: 22. September 2025",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000365502-eqs-software-updates-22-september-2025",
+      "modified": "Fri, 24 Oct, 2025 at 4:17 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000365502-eqs-software-updates-22-september-2025.md",
+      "asset_count": 6
+    },
+    {
+      "article_id": "103000365187",
+      "title": "Updates to the VSME Module: Aligning with the Latest EU Guidance",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000365187-updates-to-the-vsme-module-aligning-with-the-latest-eu-guidance",
+      "modified": "Thu, 6 Nov, 2025 at 4:52 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000365187-updates-to-the-vsme-module-aligning-with-the-latest-eu-guidance.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000362764",
+      "title": "CO₂ Workflow Update",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000362764-co%E2%82%82-workflow-update",
+      "modified": "Wed, 27 Aug, 2025 at 4:35 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Software Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Software Updates",
+      "markdown_path": "content/product-and-regulatory-updates/software-updates/103000362764-co2-workflow-update.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000399702",
+      "title": "EQS Regulatory Updates: 17. April 2026",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000399702-eqs-regulatory-updates-17-april-2026",
+      "modified": "Fri, 24 Apr at 2:26 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Regulatory Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Regulatory Updates",
+      "markdown_path": "content/product-and-regulatory-updates/regulatory-updates/103000399702-eqs-regulatory-updates-17-april-2026.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000396684",
+      "title": "EQS Regulatory Updates: 25. March 2026",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000396684-eqs-regulatory-updates-25-march-2026",
+      "modified": "Wed, 25 Mar at 5:03 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Regulatory Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Regulatory Updates",
+      "markdown_path": "content/product-and-regulatory-updates/regulatory-updates/103000396684-eqs-regulatory-updates-25-march-2026.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000390666",
+      "title": "EQS-Regulatory Updates 13. February 2026",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000390666-eqs-regulatory-updates-13-february-2026",
+      "modified": "Wed, 25 Mar at 5:03 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Regulatory Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Regulatory Updates",
+      "markdown_path": "content/product-and-regulatory-updates/regulatory-updates/103000390666-eqs-regulatory-updates-13-february-2026.md",
+      "asset_count": 8
+    },
+    {
+      "article_id": "103000387957",
+      "title": "EQS-Regulatory Updates 15. January 2026",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000387957-eqs-regulatory-updates-15-january-2026",
+      "modified": "Thu, 15 Jan at 9:28 AM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Regulatory Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Regulatory Updates",
+      "markdown_path": "content/product-and-regulatory-updates/regulatory-updates/103000387957-eqs-regulatory-updates-15-january-2026.md",
+      "asset_count": 7
+    },
+    {
+      "article_id": "103000379600",
+      "title": "EQS Regulatory Updates 24. November 2025",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000379600-eqs-regulatory-updates-24-november-2025",
+      "modified": "Mon, 24 Nov, 2025 at 12:33 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Regulatory Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Regulatory Updates",
+      "markdown_path": "content/product-and-regulatory-updates/regulatory-updates/103000379600-eqs-regulatory-updates-24-november-2025.md",
+      "asset_count": 8
+    },
+    {
+      "article_id": "103000373619",
+      "title": "EQS Regulatory Updates 10. November 2025",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000373619-eqs-regulatory-updates-10-november-2025",
+      "modified": "Mon, 10 Nov, 2025 at 4:04 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Regulatory Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Regulatory Updates",
+      "markdown_path": "content/product-and-regulatory-updates/regulatory-updates/103000373619-eqs-regulatory-updates-10-november-2025.md",
+      "asset_count": 7
+    },
+    {
+      "article_id": "103000367840",
+      "title": "EQS Regulatory Updates 13. October 2025",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000367840-eqs-regulatory-updates-13-october-2025",
+      "modified": "Mon, 13 Oct, 2025 at 5:31 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Regulatory Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Regulatory Updates",
+      "markdown_path": "content/product-and-regulatory-updates/regulatory-updates/103000367840-eqs-regulatory-updates-13-october-2025.md",
+      "asset_count": 11
+    },
+    {
+      "article_id": "103000365684",
+      "title": "EQS-Regulatory Updates 23. September 2025",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000365684-eqs-regulatory-updates-23-september-2025",
+      "modified": "Wed, 1 Oct, 2025 at 1:13 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Regulatory Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Regulatory Updates",
+      "markdown_path": "content/product-and-regulatory-updates/regulatory-updates/103000365684-eqs-regulatory-updates-23-september-2025.md",
+      "asset_count": 13
+    },
+    {
+      "article_id": "103000362763",
+      "title": "EQS-Regulatory Updates 28. August 2025",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000362763-eqs-regulatory-updates-28-august-2025",
+      "modified": "Thu, 28 Aug, 2025 at 2:20 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Regulatory Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Regulatory Updates",
+      "markdown_path": "content/product-and-regulatory-updates/regulatory-updates/103000362763-eqs-regulatory-updates-28-august-2025.md",
+      "asset_count": 12
+    },
+    {
+      "article_id": "103000358386",
+      "title": "EQS-Regulatory Updates 8. July 2025",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000358386-eqs-regulatory-updates-8-july-2025",
+      "modified": "Wed, 27 Aug, 2025 at 11:25 AM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Regulatory Updates"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Regulatory Updates",
+      "markdown_path": "content/product-and-regulatory-updates/regulatory-updates/103000358386-eqs-regulatory-updates-8-july-2025.md",
+      "asset_count": 12
+    },
+    {
+      "article_id": "103000389654",
+      "title": "Sustainability Update: Draft Simplified ESRS Published",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000389654-sustainability-update-draft-simplified-esrs-published",
+      "modified": "Mon, 2 Feb at 12:12 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Sustainability Knowledge"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Sustainability Knowledge",
+      "markdown_path": "content/product-and-regulatory-updates/sustainability-knowledge/103000389654-sustainability-update-draft-simplified-esrs-published.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000389658",
+      "title": "Agreement reached in the CSRD trilogue",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000389658-agreement-reached-in-the-csrd-trilogue",
+      "modified": "Mon, 2 Feb at 12:12 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Sustainability Knowledge"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Sustainability Knowledge",
+      "markdown_path": "content/product-and-regulatory-updates/sustainability-knowledge/103000389658-agreement-reached-in-the-csrd-trilogue.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000389659",
+      "title": "Sustainability Update: EU Taxonomy Amendments Published",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000389659-sustainability-update-eu-taxonomy-amendments-published",
+      "modified": "Mon, 2 Feb at 12:17 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Sustainability Knowledge"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Sustainability Knowledge",
+      "markdown_path": "content/product-and-regulatory-updates/sustainability-knowledge/103000389659-sustainability-update-eu-taxonomy-amendments-published.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000389660",
+      "title": "Sustainability Update: Why the Simplified ESRS is not an isolated framework",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000389660-sustainability-update-why-the-simplified-esrs-is-not-an-isolated-framework",
+      "modified": "Mon, 2 Feb at 12:21 PM",
+      "breadcrumbs": [
+        "Product & Regulatory updates",
+        "Sustainability Knowledge"
+      ],
+      "category": "Product & Regulatory updates",
+      "folder": "Sustainability Knowledge",
+      "markdown_path": "content/product-and-regulatory-updates/sustainability-knowledge/103000389660-sustainability-update-why-the-simplified-esrs-is-not-an-isolated-framework.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000355416",
+      "title": "How to set Reduction Targets",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000355416-how-to-set-reduction-targets",
+      "modified": "Fri, 17 Apr at 4:40 PM",
+      "breadcrumbs": [
+        "Reduction Planner"
+      ],
+      "category": "Reduction Planner",
+      "folder": "General",
+      "markdown_path": "content/reduction-planner/general/103000355416-how-to-set-reduction-targets.md",
+      "asset_count": 9
+    },
+    {
+      "article_id": "103000355445",
+      "title": "What is the Business as Usual (BAU) forecast?",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000355445-what-is-the-business-as-usual-bau-forecast-",
+      "modified": "Fri, 17 Apr at 10:50 AM",
+      "breadcrumbs": [
+        "Reduction Planner"
+      ],
+      "category": "Reduction Planner",
+      "folder": "General",
+      "markdown_path": "content/reduction-planner/general/103000355445-what-is-the-business-as-usual-bau-forecast.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000392214",
+      "title": "Start Your Reduction Plan",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000392214-start-your-reduction-plan",
+      "modified": "Fri, 17 Apr at 10:43 AM",
+      "breadcrumbs": [
+        "Reduction Planner"
+      ],
+      "category": "Reduction Planner",
+      "folder": "General",
+      "markdown_path": "content/reduction-planner/general/103000392214-start-your-reduction-plan.md",
+      "asset_count": 7
+    },
+    {
+      "article_id": "103000392219",
+      "title": "About CO2 Reduction Planning and SBTi",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000392219-about-co2-reduction-planning-and-sbti",
+      "modified": "Thu, 16 Apr at 2:13 PM",
+      "breadcrumbs": [
+        "Reduction Planner"
+      ],
+      "category": "Reduction Planner",
+      "folder": "General",
+      "markdown_path": "content/reduction-planner/general/103000392219-about-co2-reduction-planning-and-sbti.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000392227",
+      "title": "About Reduction Targets and SBTi alignment",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000392227-about-reduction-targets-and-sbti-alignment",
+      "modified": "Fri, 17 Apr at 3:23 PM",
+      "breadcrumbs": [
+        "Reduction Planner"
+      ],
+      "category": "Reduction Planner",
+      "folder": "General",
+      "markdown_path": "content/reduction-planner/general/103000392227-about-reduction-targets-and-sbti-alignment.md",
+      "asset_count": 1
+    },
+    {
+      "article_id": "103000392256",
+      "title": "About Carbon Price and how to use it",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000392256-about-carbon-price-and-how-to-use-it",
+      "modified": "Fri, 17 Apr at 12:08 PM",
+      "breadcrumbs": [
+        "Reduction Planner"
+      ],
+      "category": "Reduction Planner",
+      "folder": "General",
+      "markdown_path": "content/reduction-planner/general/103000392256-about-carbon-price-and-how-to-use-it.md",
+      "asset_count": 2
+    },
+    {
+      "article_id": "103000319027",
+      "title": "Mining",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319027-mining",
+      "modified": "Thu, 23 Jan, 2025 at 6:44 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319027-mining.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319028",
+      "title": "Oil & Gas - Upstream & Services",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319028-oil-gas-upstream-services",
+      "modified": "Thu, 23 Jan, 2025 at 6:45 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319028-oil-gas-upstream-services.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319029",
+      "title": "Real Estate & Services",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319029-real-estate-services",
+      "modified": "Thu, 23 Jan, 2025 at 6:46 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319029-real-estate-services.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319030",
+      "title": "Advertising & Marketing",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319030-advertising-marketing",
+      "modified": "Thu, 23 Jan, 2025 at 6:47 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319030-advertising-marketing.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319031",
+      "title": "Education",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319031-education",
+      "modified": "Thu, 23 Jan, 2025 at 6:48 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319031-education.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319032",
+      "title": "Professional & Commercial Services",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319032-professional-commercial-services",
+      "modified": "Thu, 23 Jan, 2025 at 6:49 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319032-professional-commercial-services.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319033",
+      "title": "Media & Communication",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319033-media-communication",
+      "modified": "Thu, 23 Jan, 2025 at 6:50 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319033-media-communication.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319034",
+      "title": "Software & IT Services",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319034-software-it-services",
+      "modified": "Thu, 23 Jan, 2025 at 6:51 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319034-software-it-services.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319035",
+      "title": "Transportation",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319035-transportation",
+      "modified": "Thu, 23 Jan, 2025 at 6:51 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319035-transportation.md",
+      "asset_count": 0
+    },
+    {
+      "article_id": "103000319036",
+      "title": "Wholesale & Retail trade",
+      "source_url": "https://daato.freshdesk.com/en/support/solutions/articles/103000319036-wholesale-retail-trade",
+      "modified": "Thu, 23 Jan, 2025 at 6:52 PM",
+      "breadcrumbs": [
+        "ESRS",
+        "DMA Double Materiality - IRO-Suggestions"
+      ],
+      "category": "ESRS",
+      "folder": "DMA Double Materiality - IRO-Suggestions",
+      "markdown_path": "content/esrs/dma-double-materiality-iro-suggestions/103000319036-wholesale-retail-trade.md",
+      "asset_count": 0
+    }
+  ]
+}

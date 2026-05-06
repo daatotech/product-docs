@@ -1,0 +1,99 @@
+---
+title: "Analytics And Reporting"
+module: "EU Taxonomy"
+flow: "Analytics And Export"
+status: code-and-live-validated
+source_count: 1
+source_articles:
+  - "docs/99-source-freshdesk/content/eu-taxonomy/analytics-and-reporting/103000306875-analytics-reporting-how-to-analyze-the-results-and-export-them.md"
+---
+
+# Analytics And Reporting
+
+## Purpose
+
+Analytics & Reporting summarizes the completed EU Taxonomy assessment and financial information so users can analyze eligibility/alignment results and export the Taxonomy table.
+
+## User Roles And Permissions
+
+- Module managers and admins can access group-level analytics for reports they manage.
+- Entity-level roles can access entity-level dashboards where their permissions allow it.
+- Approvers can review analytics where their role includes dashboard access.
+
+## Entry Points
+
+- Open **Modules** -> **EU Taxonomy**.
+- Open **Reports** and click **Manage** on the report.
+- Use the report step navigation and select **Analytics & Reporting** when available.
+
+## Main User Flow
+
+1. Complete or collect the required eligibility, safeguards, alignment, and financial information.
+2. Open **Analytics & Reporting**.
+3. Review dashboard results for taxonomy eligibility and alignment.
+4. If the report was linked to a previous report during report creation or editing, review the previous-year comparison values in the Taxonomy table where available.
+5. Use export actions to download the Taxonomy table/report output.
+
+## System Behavior
+
+- The dashboard is calculated from selected activities, assessment answers, and financial data.
+- Entity-level reports contribute to aggregated report-level results when data collection is used.
+- The optional previous report link is used only for comparison in the Taxonomy table. It does not pre-fill or copy the current report's setup, selected entities, activities, answers, requests, workflow state, due dates, or financial information.
+- For previous-year comparison, the system loads the linked previous report, matches activities that also exist in the current report, and calculates previous-year taxonomy-aligned proportions from the previous report's assessment and financial data.
+- Analytics can be unavailable or incomplete until required data collection and assessment steps have progressed.
+
+## Data Model
+
+- Analytics combines report/entity step data, taxonomy activity selections, minimum safeguards answers, alignment answers, and financial information.
+- If a previous report is linked, Analytics also reads the previous report's activity, assessment, and financial data for matching activities.
+- Report matrix endpoints calculate the data needed for Taxonomy table-style output.
+
+## States And Statuses
+
+- Analytics is not meaningful before assessment and financial data exist.
+- Entity-based reports depend on selected entities completing and approving their data.
+- Parent-company-only reports use the single internal report context.
+
+## Validation And Error Handling
+
+- Missing financial information or incomplete assessment answers can lead to incomplete dashboard and export results.
+- Previous-year comparison values are only available where the linked previous report exists and contains matching activities with usable financial and assessment data.
+- Users without dashboard permissions cannot access the relevant analytics view.
+
+## Imports, Exports, And Integrations
+
+- Export produces EU Taxonomy report output based on the calculated report matrix.
+- Analytics uses data from eligibility, minimum safeguards, alignment, financial information, and optional previous-year report data.
+
+## Notifications
+
+- Analytics and export do not send notifications by themselves.
+- Upstream data collection, request, and approval actions can notify users before data reaches analytics.
+
+## Edge Cases
+
+- Analytics may be hidden from some entity-level approver/manager views depending on role and route context.
+- Export quality depends on complete activity classification and financial data.
+
+## Source Evidence
+
+- [Analytics & Reporting - how to analyze the results and export them](../../99-source-freshdesk/content/eu-taxonomy/analytics-and-reporting/103000306875-analytics-reporting-how-to-analyze-the-results-and-export-them.md)
+
+## Code Exploration Checklist
+
+- Analytics and report matrix behavior reviewed in code.
+- Dashboard and export dependencies documented.
+- Role-dependent analytics access noted.
+
+## Imported Freshdesk Content
+
+### Analytics & Reporting - how to analyze the results and export them
+
+Freshdesk source: [https://daato.freshdesk.com/en/support/solutions/articles/103000306875-analytics-reporting-how-to-analyze-the-results-and-export-them](https://daato.freshdesk.com/en/support/solutions/articles/103000306875-analytics-reporting-how-to-analyze-the-results-and-export-them)
+
+The taxonomy eligibility and alignment of a company must be published in the form of the so-called Taxonomy Table, which looks as follows and is generated by Daato for you. It can be downloaded by clicking the "Export Report" button. Additionally, Daato offers an analysis dashboard.
+
+![Image](../../99-source-freshdesk/assets/articles/103000306875/image-001.png)
+
+
+> Video: [HeyGen video player](https://app.heygen.com/embeds/86669eab834f4371b776c2450c3c11ca)
